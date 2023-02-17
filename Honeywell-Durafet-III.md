@@ -1,0 +1,1 @@
+The durafet sensor is used to collect pH and temperature data. The system was initially designed to support this sensor.
