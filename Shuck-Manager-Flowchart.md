@@ -2,8 +2,8 @@ A quick way to understand how the Shuck Manager companion app works with the Shu
 
 ```mermaid
 graph TD;
-    On Create-->Start Date/End Date;
-    On Create-->Scan button toggle;
-    Scan button toggle-->(if scanning) stop scanning;
-    Scan button toggle-->(if not scanning) start scanning;
+    On_Create-->Start_Date/End_Date;
+    On_Create-->Scan_button_toggle;
+    Scan_button_toggle-->(if_scanning)_stop_scanning;
+    Scan_button_toggle-->(if_not_scanning)_start_scanning;
 ```
