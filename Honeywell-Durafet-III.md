@@ -1,1 +1,2 @@
 The durafet sensor is used to collect pH and temperature data. The system was initially designed to support this sensor.
+https://process.honeywell.com/us/en/products/process-instruments/analytical-instruments-and-sensors/ph-orp/durafet-ph-sensor
