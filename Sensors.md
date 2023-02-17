@@ -1,0 +1,1 @@
+The system uses various sensors to capture environmental data.
