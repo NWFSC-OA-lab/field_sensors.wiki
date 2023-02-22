@@ -1,0 +1,1 @@
+The sensor system is uses Bluetooth to transfer data to an android app.
