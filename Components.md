@@ -1,0 +1,1 @@
+The sensor system is built from the following components:
