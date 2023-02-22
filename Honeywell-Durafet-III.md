@@ -3,3 +3,5 @@ Honeywell's Durafet III is a pH and temperature probe that uses an ISFET to take
 The Durafet III uses a transistor gate with a threshold voltage that is dependent on the surrounding ion concentration. The gate of the transistor must stay in contact with the liquid being measured. As such, the device must be kept in liquid as constantly as possible, and efforts must be taken to prevent biofouling in real world implementations. The device's pH sensor is non-glass, which is up to ten times faster than a glass sensor and is more durable than other sensors on the market. The device uses a reference gel and electrode to measure pH. These components can go bad over time but are marketed as being easily replaceable. In our tests, we have found that this is not the case, and have presently been unable to successfully replace the gel to fix a broken device.
 
 The Durafet III includes IP68 watertight cables and integral temperature compensation.
+
+Further information and documentation can be found at Honeywell's website: https://process.honeywell.com/us/en/products/process-instruments/analytical-instruments-and-sensors/ph-orp/durafet-ph-sensor
