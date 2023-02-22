@@ -1,0 +1,1 @@
+Our project aims to develop sensors for aquatic data collection. Specifically, we are looking to collect pH and temperature data in oyster farms.
