@@ -6,3 +6,5 @@ The Durafet III includes IP68 watertight cables and integral temperature compens
 
 Further information and documentation can be found at Honeywell's website:
 [Honeywell Durafet Probe](https://process.honeywell.com/us/en/products/process-instruments/analytical-instruments-and-sensors/ph-orp/durafet-ph-sensor)
+
+![](https://honeywell.scene7.com/is/image/Honeywell65/pmt-hps-durafet-ph-sensor-image)
