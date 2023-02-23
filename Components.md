@@ -1,4 +1,7 @@
 Our sensor system is built from the following components:
+
+**Basic Components**
+
 * [ELEGOO Arduino Mega](https://www.amazon.com/ELEGOO-ATmega2560-ATMEGA16U2-Compatible-Arduino/dp/B091DSB8HY)
 * [DSD TECH bluetooth module](https://www.amazon.com/DSD-TECH-Bluetooth-iBeacon-Arduino/dp/B06WGZB2N4)
 * [Adafruit MicroSD card breakout](https://www.adafruit.com/product/254)
@@ -13,5 +16,10 @@ Our sensor system is built from the following components:
 * [Honeywell Durafet III Probe](https://process.honeywell.com/us/en/products/process-instruments/analytical-instruments-and-sensors/ph-orp/durafet-ph-sensor) or [PyroScience Pico-pH-SUB Probe](https://www.pyroscience.com/en/products/all-meters/pico-ph-sub)
 * Various Resistors
 * Various connector cables
+
+**Additional Cellular Components**
+
+* [LTE Shield](https://www.botletics.com/products/sim7000-shield)
+* SIM Card
 
 Certain Parts, including the cell battery or the micro-SD card can be substituted with comparable parts of a different brand while still being comatible with the system.
