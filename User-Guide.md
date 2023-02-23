@@ -22,4 +22,25 @@ Basic steps to build and implement. Average User Level.
 
 **Android App Steps**
 
+**Durafet Calibration** Written By: Paul McElhany 2022.05.24
 
+1. Put enough tris buffer in a beaker that you can suspend the fully submerged.
+1. Put the beaker of tris in a water bath with a stable temperature. It is best if this temperature is near the temperature range where the Durafet will be deployed.
+1. Suspend the Durafet in the beaker of tris
+1. Wait at least 20 minutes for the Durafet temperature and pH voltage reading to stabilize.
+1. Record the temperature in the beaker of tris with a reference thermometer. Check the temperature regularly to make sure the temperature remains stable. If temperature is not stable, fix the water bath.
+1. Record the pH voltage reading from the Durafet using ph volatage reading device (e.g. arduino with A to D module, labjack with labview, etc.). Record for sufficient duration to smooth out transient noise as in a regular pH reading. Watch the voltage readings for several minutes to before recording data to make sure it is stable. If it is not stable, wait an little longer for the probe to reach equilibrium and check that water bath is stable.
+1. Record the uncorrected Durafet temperature reading from the temperature reading devise (e.g. arduino with A to D module, labjack with labview, etc.)
+1. Calculate the pH of the Tris at the observed tris temperature measured with the reference thermometer (step 5) using the “tris” function in the R seacarb function. The relationship between temperature and tris pH is shown in figure 1. In the range 10-15°C, the relationship can be approximated by the linear function.
+
+         tris_ph = (-0.03348)t + 8.91597
+1. Use the reference thermometer temperature, the pH voltage reading and the calculated tris pH as input parameters for the pH calibration of the sensor.
+1. Use the difference between the reference thermometer reading the uncorrected temperature reading from the Durafet as an offset correction factor for the Durafet temperature calibration. The correction function is simply:
+
+             Corrected_durafet_t = uncorrected_durafet_t + correction_factor
+          
+   Note that the correction factor can be positive or negative.
+
+
+
+**Pico-pH Calibration**
