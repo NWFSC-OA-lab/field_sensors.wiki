@@ -44,3 +44,5 @@ Basic steps to build and implement. Average User Level.
 
 
 **Pico-pH Calibration**
+
+The Pico-pH sensor can be calibrated with a 1-point calibration, a 2-point calibration, and a pH-offset adjustment. The 1-point calibration is required and uses highly acidic conditions of pH < 3. The 2-point calibration is highly recommended and uses both highly acidic conditions with pH < 3 and highly basic conditions with pH > 10. The pH-offset adjustment is used for a complex medium and uses a solution within the range of pHs that you expect to measure. The one- and two-point calibrations use dissolvable tablets sold by PyroScience to create the solutions. For best measurement results, PyroScience recommends at least a 2-point calibration before each measurement.
