@@ -6,8 +6,8 @@ Our system uses DSD Tech's Bluetooth module to communicate with an android app. 
 
 **Cellular**
 
-Cellular communication will require an additional shield component and SIM card. When the system has a cellular connection, data can be sent immediately to the online web server for display and processing. The cellular system is currently unfinished, but has the goal of collecting data consistently for remote viewing.
+Cellular communication will require an additional shield component and SIM card. When the system has a cellular connection, data can be sent immediately to the online web server for display and processing. The cellular system is currently unfinished but has the goal of collecting data consistently for remote viewing.
 
 **Web Server**
 
-Currently unfinished.
+Currently being developed.
