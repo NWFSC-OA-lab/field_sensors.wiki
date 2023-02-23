@@ -4,4 +4,5 @@ The Pico-pH sensor uses a gel to absorb ions, then a blue LED is shined on the g
 
 The Pico-pH sensor is touted as having a low power consumption of 10 mA on average during operation. The sensor has a temperature resolution of 0.02 degrees Celsius and a temperature accuracy of +- 0.5 degrees Celsius. The device has a max sampling rate of 20 samples per second.
 
-For more information and documentation, see the Pyroscience website: https://www.pyroscience.com/en/products/all-meters/pico-ph-sub
+For more information and documentation, see the Pyroscience website: 
+[Pyroscience Pico-pH Probe](https://www.pyroscience.com/en/products/all-meters/pico-ph-sub)
