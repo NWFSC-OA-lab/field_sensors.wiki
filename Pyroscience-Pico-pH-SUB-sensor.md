@@ -6,3 +6,5 @@ The Pico-pH sensor is touted as having a low power consumption of 10 mA on avera
 
 For more information and documentation, see the Pyroscience website: 
 [Pyroscience Pico-pH Probe](https://www.pyroscience.com/en/products/all-meters/pico-ph-sub)
+
+![](https://www.pyroscience.com/files/website_data/Bilder/Ger%C3%A4te/PICO2-SUBPORT/SUBPORT-PICO2_Overview_Gallery_1.JPG)
