@@ -4,4 +4,5 @@ The Durafet III uses a transistor gate with a threshold voltage that is dependen
 
 The Durafet III includes IP68 watertight cables and integral temperature compensation.
 
-Further information and documentation can be found at Honeywell's website: https://process.honeywell.com/us/en/products/process-instruments/analytical-instruments-and-sensors/ph-orp/durafet-ph-sensor
+Further information and documentation can be found at Honeywell's website:
+[Honeywell Durafet Probe](https://process.honeywell.com/us/en/products/process-instruments/analytical-instruments-and-sensors/ph-orp/durafet-ph-sensor)
