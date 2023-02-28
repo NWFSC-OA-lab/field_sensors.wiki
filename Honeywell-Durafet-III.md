@@ -8,3 +8,5 @@ Further information and documentation can be found at Honeywell's website:
 [Honeywell Durafet Probe](https://process.honeywell.com/us/en/products/process-instruments/analytical-instruments-and-sensors/ph-orp/durafet-ph-sensor)
 
 ![](https://honeywell.scene7.com/is/image/Honeywell65/pmt-hps-durafet-ph-sensor-image)
+![](https://github.com/NWFSC-OA-lab/field_sensors/blob/main/images/DataSheet%20Images/Durafet%20dimensions.PNG)
+![](https://github.com/NWFSC-OA-lab/field_sensors/blob/main/images/DataSheet%20Images/Durafet%20Specifications.PNG)
