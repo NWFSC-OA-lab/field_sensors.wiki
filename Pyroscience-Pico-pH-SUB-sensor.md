@@ -9,3 +9,7 @@ For more information and documentation, see the Pyroscience website:
 
 ![](https://www.pyroscience.com/files/website_data/Bilder/Ger%C3%A4te/PICO2-SUBPORT/SUBPORT-PICO2_Overview_Gallery_1.JPG)
 
+![](https://github.com/NWFSC-OA-lab/field_sensors/blob/main/images/DataSheet%20Images/Pico-pH%20Parts.PNG)
+
+![](https://github.com/NWFSC-OA-lab/field_sensors/blob/main/images/DataSheet%20Images/Pico-pH%20Specifications.PNG)
+![](https://github.com/NWFSC-OA-lab/field_sensors/blob/main/images/DataSheet%20Images/Pico-pH%20Specifications2.PNG)
