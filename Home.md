@@ -10,11 +10,14 @@ Take a look at our shuck manager flow chart [here](https://github.com/NWFSC-OA-l
 * [User Guide](https://github.com/NWFSC-OA-lab/field_sensors/wiki/User-Guide)
 * [Components](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Components)
 * [Circuit Design](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Circuit-Design)
-* [Durafet Probe](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Honeywell-Durafet-III)
-* [Pico-pH Probe](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Pyroscience-Pico-pH-SUB-sensor)
 * [Connectivity](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Connectivity)
 * [Advanced Implementation](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Advanced-Implementation)
 * [Troubleshooting](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Troubleshooting)
+
+**Sensor Information**
+* [Durafet Probe](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Honeywell-Durafet-III)
+* [Pico-pH Probe](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Pyroscience-Pico-pH-SUB-sensor)
+* [Conductivity Probe](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Conductivity-Sensor)
 
 **Other Information**
 * [Helpful Resources](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Helpful-Resources)
