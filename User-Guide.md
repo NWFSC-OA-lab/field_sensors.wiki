@@ -2,7 +2,14 @@ Basic steps to build and implement. Average User Level.
 
 **Construction Steps**
 
-1. 
+* **Arduino Hardware:**
+
+* **Durafet Probe:**
+
+* **Pico-pH Probe:**
+
+* **Conductivity Probe:**
+![](https://github.com/NWFSC-OA-lab/field_sensors/blob/main/images/Conductivity%20sensor%20connections.PNG)
 
 **Cellular Implementation Steps**
 
