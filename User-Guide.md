@@ -57,3 +57,7 @@ The Pico-pH sensor can be calibrated with a 1-point calibration, a 2-point calib
 1. Open the PyroScience pH buffer capsules with pH 2. Dissolve the capsule in 100 mL demineralized water and mix well.
    -It is recommended to calibrate at a temperature similar to what you will be measuring
 2. 
+
+**Conductivity Probe Calibration**
+
+The conductivity probe can be calibrated in either UART or I2C mode, but UART mode is recommended. The probe can be calibrated in one mode, then switched to the other if needed. The probe must first use a dry calibration, then either a one- or two-point calibration. The conductivity probe has an automatic temperature compensation but can also be calibrated to have a more accurate temperature compensation.
