@@ -6,5 +6,5 @@ Guide to full implementation. EE level.
 
 **Extracting Data**
 
-
+**Relevant Equations**
 
