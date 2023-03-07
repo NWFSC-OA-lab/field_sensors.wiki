@@ -13,6 +13,8 @@ Basic steps to build and implement. Average User Level.
 
 **Cellular Implementation Steps**
 
+We are Currently in the progress of implementing cellular connectivity. Implementation details will be added when our cellular connectivity is functional.
+
 **Arduino Code Steps**
 
 1. Connect completed hardware system to a computer through the Arduino's USB type B port.
