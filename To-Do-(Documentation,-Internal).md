@@ -10,5 +10,6 @@
 * Finish user guide with build process and calibration processes.
 * Format works cited page and add citations below images.
 * Add project e-mail to home page.
-* See if you can link to specific sections of a page, like how Wikipedia has a table of contents at the top of a page that links to sections lower ont he same page
-* See if there is a way to hide pages in the github wiki
+* See if you can link to specific sections of a page, like how Wikipedia has a table of contents at the top of a page that links to sections lower ont he same page.
+* See if there is a way to hide pages in the github wiki.
+* Find out if pictures can be resized in the wiki.
