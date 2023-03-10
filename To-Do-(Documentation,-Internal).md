@@ -14,3 +14,4 @@
 * See if there is a way to hide pages in the github wiki.
 * Find out if pictures can be resized in the wiki.
 * Update cellular info and components
+* System texting page
