@@ -8,7 +8,7 @@
 * Detail advanced implementation page: write instruction sets and summaries at the level of an electrical engineer.
 * Detail troubleshooting processes that are currently outlined.
 * Format works cited page and add citations below images.
-* System testing page
+
 
 **Can't finish yet**
 
@@ -16,6 +16,7 @@
 * Add web server info to the connectivity page. (Waiting for web server meeting w/ Vaibhev)
 * Finish user guide with build process and calibration processes. (Can do some, some has to wait for finished implementation of all parts)
 * Update cellular info and components (Can start but will need to update when implemented).
+* System testing page (need system testing plan)
 
 **Low Priority**
 
