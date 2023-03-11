@@ -52,13 +52,16 @@ We are Currently in the progress of implementing cellular connectivity. Implemen
 
 
 
-**Pico-pH Calibration**
+**Pico-pH Calibration** (TO BE UPDATED when we implement the pico-pH probe, need to include how to set calibration mode on software side.)
 
 The Pico-pH sensor can be calibrated with a 1-point calibration, a 2-point calibration, and a pH-offset adjustment. The 1-point calibration is required and uses highly acidic conditions of pH < 3. The 2-point calibration is highly recommended and uses both highly acidic conditions with pH < 3 and highly basic conditions with pH > 10. The pH-offset adjustment is used for a complex medium and uses a solution within the range of pHs that you expect to measure. The one- and two-point calibrations use dissolvable tablets sold by PyroScience to create the solutions. For best measurement results, PyroScience recommends at least a 2-point calibration before each measurement.
 
 1. Open the PyroScience pH buffer capsules with pH 2. Dissolve the capsule in 100 mL demineralized water and mix well.
    -It is recommended to calibrate at a temperature similar to what you will be measuring
-2. 
+2. Place the sensor in the solution and ensure it is completely immersed and no bubbles are near the sensor.
+3. If the sensor was previously stored in dry conditions, leave the sensor in the solution for at least 60 minutes.
+4. If the sensor was not previously being stored in dry conditions, let the sensor soak until the stable sensor signal is received from the device. It is recommended to soak the sensor for at least 15 minutes regardless of the sensor output.
+5. If you will be using a second calibration point, repeat steps 1-4 with an 11-pH buffer capsule.
 
 **Conductivity Probe Calibration**
 
