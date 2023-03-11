@@ -6,13 +6,16 @@
 **High Priority**
 
 * Detail advanced implementation page: write instruction sets and summaries at the level of an electrical engineer.
-* Add PCB design to circuit design page, and link to how you can order one
-* Add web server info to the connectivity page.
 * Detail troubleshooting processes that are currently outlined.
-* Finish user guide with build process and calibration processes.
 * Format works cited page and add citations below images.
-* Update cellular info and components
 * System testing page
+
+**Can't finish yet**
+
+* Add PCB design to circuit design page, and link to how you can order one (need PCB design)
+* Add web server info to the connectivity page. (Waiting for web server meeting w/ Vaibhev)
+* Finish user guide with build process and calibration processes. (Can do some, some has to wait for finished implementation of all parts)
+* Update cellular info and components (Can start but will need to update when implemented).
 
 **Low Priority**
 
