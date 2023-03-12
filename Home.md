@@ -7,8 +7,9 @@ Find out more about our project [here](https://github.com/NWFSC-OA-lab/field_sen
 Take a look at our shuck manager flow chart [here](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Shuck-Manager-Flowchart).
 
 **Implementation Details**
-* [User Guide](https://github.com/NWFSC-OA-lab/field_sensors/wiki/User-Guide)
 * [Components](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Components)
+* [User Guide](https://github.com/NWFSC-OA-lab/field_sensors/wiki/User-Guide)
+* [Test Procedures](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Test-Procedures)
 * [Circuit Design](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Circuit-Design)
 * [Connectivity](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Connectivity)
 * [Advanced Implementation](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Advanced-Implementation)
