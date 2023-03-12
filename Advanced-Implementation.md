@@ -2,6 +2,10 @@ Guide to full implementation. EE level.
 
 **Code Modifications**
 
+Our system code is stored in the [repository](https://github.com/NWFSC-OA-lab/field_sensors) connected to this wiki. [Shuckmaster](https://github.com/NWFSC-OA-lab/field_sensors/tree/main/ShuckMaster) is the main Arduino code for our project, it utilizes various default libraries and custom support files to control the microcontroller and its external components. [ShuckManager](https://github.com/NWFSC-OA-lab/field_sensors/tree/main/ShuckManager) is the main Android app code for our project.
+* **ShuckMaster**: the ShuckMaster code is written in Arduino code (A subset of C/C++). It controls and receives data from any connected sensors, and sends that data to the Android app.
+* **ShuckManager**: The ShuckManager code is written in Kotlin. It sacns and connects to a nearby ShuckMaster module using bluetooth. It can then request data from the system and display that data on the phone. Additionally, the code can be used to change the settings of the ShuckMaster module, as well as forward the data to the web server.
+
 **Custom Sensor Implementation**
 
 TBD, needs final circuit design
