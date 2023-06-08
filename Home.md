@@ -16,8 +16,9 @@ Take a look at our shuck manager flow chart [here](https://github.com/NWFSC-OA-l
 * [Troubleshooting](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Troubleshooting)
 
 **Sensor Information**
-* [Durafet Probe](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Honeywell-Durafet-III)
+* [Durafet Probe (no longer used)](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Honeywell-Durafet-III)
 * [Pico-pH Probe](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Pyroscience-Pico-pH-SUB-sensor)
+* Tempurature Probe
 * [Conductivity Probe](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Conductivity-Sensor)
 
 **Other Information**
