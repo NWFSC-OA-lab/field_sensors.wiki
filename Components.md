@@ -44,7 +44,7 @@ Our sensor system is built from the following components:
 * [2 Pass throughs](https://www.mcmaster.com/products/pass-throughs/compact-plastic-submersible-cord-grips/)
 * PVC Cement
 
-** Legacy Components**
+**Legacy Components**
 
 * [MAX660MX/NOPB Voltage Regulator](https://www.ichunter.com/product-detail/6678867-max660mx?msclkid=5d09a386382d190ddc8ac078b6a23dcd)
 * [TXS0108E 8-bit Level Shifter](https://www.amazon.com/HiLetgo-TXS0108E-Conversion-Bi-Directional-Converter/dp/B07BNYVJBB/ref=d_pd_sbs_vft_med_sccl_4_1/143-6255483-4830833?pd_rd_w=oUscC&content-id=amzn1.sym.38bbd1de-73a5-4ef9-9954-df27c3112829&pf_rd_p=38bbd1de-73a5-4ef9-9954-df27c3112829&pf_rd_r=NNK3T06KEP05WMREDZW6&pd_rd_wg=J4SP6&pd_rd_r=9e37759c-827c-4aa1-8422-a37ae90b087c&pd_rd_i=B07BNYVJBB&psc=1)
