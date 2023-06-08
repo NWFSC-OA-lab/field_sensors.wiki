@@ -27,11 +27,6 @@ Our sensor system is built from the following components:
 * [EZO Conductivity Circuit](https://atlas-scientific.com/embedded-solutions/ezo-conductivity-circuit/)
 * [Humidity Sensor](https://www.digikey.com/en/products/detail/sensirion-ag/SHT30-DIS-B10KS/14322743)
 
-**Additional Cellular Components**
-
-* [LTE Shield](https://www.botletics.com/products/sim7000-shield)
-* SIM Card
-
 **Additional Housing Components**
 
 * [6" diameter PVC pipe](https://www.acehardware.com/departments/plumbing/pipe/plastic-pipe/4269262)
@@ -50,5 +45,7 @@ Our sensor system is built from the following components:
 * [TXS0108E 8-bit Level Shifter](https://www.amazon.com/HiLetgo-TXS0108E-Conversion-Bi-Directional-Converter/dp/B07BNYVJBB/ref=d_pd_sbs_vft_med_sccl_4_1/143-6255483-4830833?pd_rd_w=oUscC&content-id=amzn1.sym.38bbd1de-73a5-4ef9-9954-df27c3112829&pf_rd_p=38bbd1de-73a5-4ef9-9954-df27c3112829&pf_rd_r=NNK3T06KEP05WMREDZW6&pd_rd_wg=J4SP6&pd_rd_r=9e37759c-827c-4aa1-8422-a37ae90b087c&pd_rd_i=B07BNYVJBB&psc=1)
 * [ADS1115 16-bit ADC](https://www.adafruit.com/product/1085)
 * [Honeywell Durafet III Probe](https://process.honeywell.com/us/en/products/process-instruments/analytical-instruments-and-sensors/ph-orp/durafet-ph-sensor) and [Durafet Cap Adapter](https://www.lesman.com/51205965-502)
+* [LTE Shield](https://www.botletics.com/products/sim7000-shield)
+* SIM Card
 
 Certain Parts, including the cell battery or the micro-SD card can be substituted with comparable parts of a different brand while still being compatible with the system.
