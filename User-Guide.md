@@ -4,6 +4,53 @@ Basic steps to build and implement. Average User Level.
 
 * **Arduino Hardware:**
 
+Ordering PCBs:
+
+To order PCBs, simply upload the ‘Intertidal PH 2.0 Gerbers.zip’ file to JLCPCB. Leave the settings at default, and if you would like to use a stencil add that to the order here
+
+
+Assembling SMD Components:
+
+The design features a single SMD component, the humidity sensor. This part must be assembled first. 
+
+1. Place the board on a clean, flat surface that can get hot. 
+
+2. If using the stencil, line up the hole in the stencil with the footprint and secure with tape or similar. 
+
+   a. Apply a small amount of solder paste to the footprint hole (enough to fill up the gap completely
+
+   b. Using a razor, squeegee, old credit card, or something similar, scrape over the hole until it is completely filled to being flat with the top of the stencil. 
+
+   c. Remove the stencil, and ensure the application is even and consistent. If it is not, clean off with rubbing alcohol and repeat
+
+3. If not using the stencil, place a small amount of solder paste onto the pads with a toothpick or similar
+
+4. Place the part on the board, carefully aligning the pins to their pads and ensuring the notch in the ground pad lines up with the footprint. 
+
+5. Apply hot air to the board until the solder can be seen wetting to the pins. 
+
+6. Examine with a microscope/magnifying glass and clear any shorts with solder wick. 
+
+
+Assembling Through Hole Components: 
+
+1. For the resistors, capacitors, and barrel jack, simply place the leads through the holes, solder, and trim the excess lead with flush cutters
+
+2. For all other components, use female pin headers so components can be removed easily. 
+
+   a. When soldering pin headers, first do a test placement of all the headers, using full ones wherever possible and trimming them down to fill the gaps where necessary. Make sure the headers sit flat on the board (you may need to trim down/sand down the edges on some).
+ 
+   b. Going through each header one at a time, solder a single pin down to each separate header. This will keep it in place. 
+
+   c. Ensure all headers are sitting flat against the board, and if this isn’t the case, re melt the solder joint holding the header in place and push it flat. 
+
+   d. Solder the rest of the pins. 
+
+   e. On headers that will connect to the arduino, leave the extra pin length so you can plug the device into the arduino. On the headers for actual parts, trim the excess length with flush cutters. 
+
+To finish up, clean any residues on the board with rubbing alcohol and make sure all parts fit properly. 
+
+
 * **Durafet Probe:**
 
 * **Pico-pH Probe:**
