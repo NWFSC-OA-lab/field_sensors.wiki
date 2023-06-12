@@ -8,11 +8,9 @@ Our system code is stored in the [repository](https://github.com/NWFSC-OA-lab/fi
 
 **Custom Sensor Implementation**
 
-TBD, needs final circuit design
+Our implemented PCB design includes headers for all unused ports on the Arduino mega. This allows implementation of an additional shield or sensors on top of the board. As such, any additional sensors that use standard input/output ports on an Arduino should be fully implementable on top of our design. See out [circuit design page](https://github.com/NWFSC-OA-lab/field_sensors/wiki/Circuit-Design) for our full PCB design.
 
 **Extracting Data**
 
 By default, data can be extracted from the associated Android app or the web server. Data is initially stored on the on-board SD-card in the form of JSON packets. When the data is requested by the android app, the requested packets are sent over Bluetooth to the app.
-
-**Relevant Equations**
 
