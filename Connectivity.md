@@ -10,4 +10,4 @@ Cellular communication will require an additional shield component and SIM card.
 
 **Web Server**
 
-Currently being developed.
+Our system is set up to send data from the android app to a web server via an internet connection. The app sends an HTTP request to a server, allowing the server to store data within a database.
