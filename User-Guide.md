@@ -50,17 +50,12 @@ Assembling Through Hole Components:
 
 To finish up, clean any residues on the board with rubbing alcohol and make sure all parts fit properly. 
 
-
-* **Durafet Probe:**
-
-* **Pico-pH Probe:**
-
 * **Conductivity Probe:**
 ![](https://github.com/NWFSC-OA-lab/field_sensors/blob/main/images/Conductivity%20sensor%20connections.PNG)
 
 **Cellular Implementation Steps**
 
-We are Currently in the progress of implementing cellular connectivity. Implementation details will be added when our cellular connectivity is functional.
+We have not been able to successfully implement a cellular connection for the device. However, our PCB board has been designed to allow an additional cellular shield to be stacked on to our design.
 
 **Arduino Code Steps**
 
@@ -75,8 +70,6 @@ We are Currently in the progress of implementing cellular connectivity. Implemen
 5. In the Arduino IDE, go to Tools > Board, and ensure it is set to "Arduino Mega or Mega 2560"
 6. Also check that Tools > Ports is set to the COM port assigned to your board.
 7. Click the upload button in the upper left corner of the Arduino IDE.
-
-**Android App Steps**
 
 **Durafet Calibration** Written By: Paul McElhany 2022.05.24
 
